@@ -32,6 +32,7 @@ New videos add a row here, each with its own repository.
 ## Latest videos
 
 <!-- YOUTUBE:START -->
+- First episode, AWS Healthcare Ransomware Recovery, coming soon. This list updates itself daily.
 <!-- YOUTUBE:END -->
 
 [All videos on the channel →](https://www.youtube.com/channel/UCGQJ2QjzB-SES79MYSkYjHw)
