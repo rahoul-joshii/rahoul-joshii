@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://www.neuralnetwork.co.in"><img src="https://img.shields.io/badge/Neural_Network®-0E1A33?style=for-the-badge&logoColor=white" alt="Neural Network"></a>
   <a href="https://neuralnetwork.co.in/contact"><img src="https://img.shields.io/badge/Work_with_us-185ADB?style=for-the-badge" alt="Work with us"></a>
-  <!-- YOUTUBE_BADGE -->
+  <a href="https://www.youtube.com/channel/UCGQJ2QjzB-SES79MYSkYjHw"><img src="https://img.shields.io/badge/YouTube-0E1A33?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
   <!-- LINKEDIN_BADGE -->
 </p>
 
@@ -28,6 +28,13 @@ On YouTube I build those systems live in a real AWS account, step by step, with 
 | **AWS Healthcare Ransomware Recovery** (Parts 1 and 2) | Live ransomware attack on 5,000 synthetic patient records, then S3 Object Lock, KMS and EventBridge so every record comes back | [aws-healthcare-ransomware-recovery](https://github.com/rahoul-joshii/aws-healthcare-ransomware-recovery) |
 
 New videos add a row here, each with its own repository.
+
+## Latest videos
+
+<!-- YOUTUBE:START -->
+<!-- YOUTUBE:END -->
+
+[All videos on the channel →](https://www.youtube.com/channel/UCGQJ2QjzB-SES79MYSkYjHw)
 
 ## Tools I use on screen
 
