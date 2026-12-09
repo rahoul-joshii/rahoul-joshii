@@ -6,7 +6,7 @@
   <a href="https://www.neuralnetwork.co.in"><img src="https://img.shields.io/badge/Neural_Network®-0E1A33?style=for-the-badge&logoColor=white" alt="Neural Network"></a>
   <a href="https://neuralnetwork.co.in/contact"><img src="https://img.shields.io/badge/Work_with_us-185ADB?style=for-the-badge" alt="Work with us"></a>
   <a href="https://www.youtube.com/channel/UCGQJ2QjzB-SES79MYSkYjHw"><img src="https://img.shields.io/badge/YouTube-0E1A33?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
-  <!-- LINKEDIN_BADGE -->
+  <a href="https://www.linkedin.com/in/rahoul-joshii/"><img src="https://img.shields.io/badge/LinkedIn-0E1A33?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ## Hi, I'm Rahoul
