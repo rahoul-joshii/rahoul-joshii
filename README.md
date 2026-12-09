@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Rahoul Joshii, Founder of Neural Network: production AI and AWS, built for real enterprises" width="100%">
+  <img src="assets/banner.png" alt="Rahoul Joshii, Founder of Neural Network: production AI and AWS, built for the enterprise" width="100%">
 </p>
 
 <p align="center">
@@ -31,12 +31,7 @@ New videos add a row here, each with its own repository.
 
 ## Tools I use on screen
 
-![AWS](https://img.shields.io/badge/AWS-0E1A33?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Amazon S3](https://img.shields.io/badge/Amazon_S3-0E1A33?style=flat-square&logo=amazons3&logoColor=white)
-![AWS KMS](https://img.shields.io/badge/AWS_KMS-0E1A33?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Amazon EventBridge](https://img.shields.io/badge/EventBridge-0E1A33?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Python](https://img.shields.io/badge/Python-0E1A33?style=flat-square&logo=python&logoColor=white)
-![AWS CloudShell](https://img.shields.io/badge/CloudShell-0E1A33?style=flat-square&logo=gnubash&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-0E1A33?style=flat-square&logo=amazonwebservices&logoColor=white) ![Amazon S3](https://img.shields.io/badge/Amazon_S3-0E1A33?style=flat-square&logo=amazons3&logoColor=white) ![AWS KMS](https://img.shields.io/badge/AWS_KMS-0E1A33?style=flat-square&logo=amazonwebservices&logoColor=white) ![Amazon EventBridge](https://img.shields.io/badge/EventBridge-0E1A33?style=flat-square&logo=amazonwebservices&logoColor=white) ![Python](https://img.shields.io/badge/Python-0E1A33?style=flat-square&logo=python&logoColor=white) ![AWS CloudShell](https://img.shields.io/badge/CloudShell-0E1A33?style=flat-square&logo=gnubash&logoColor=white)
 
 ## How I build
 
